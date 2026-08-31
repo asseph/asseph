@@ -1,17 +1,18 @@
 #### ⛏ Current Focus:
 
-Building production-grade trading infrastructure across crypto and traditional markets.
+Building low-latency trading infrastructure for crypto and financial markets.
+- Algorithmic trading bots for **Prediction Markets** & **Perpetual DEXs**
+- Quantitative trading systems, market making & execution engines
+- Solana **memecoin trading tools** (snipers, copy trading, wallet tracking)
+- Robinhood trading automation & portfolio analytics
+- AI agents for autonomous trading, execution & risk management
+- High-performance backend infrastructure for real-time financial applications
 
-Prediction Markets — Automated trading strategies, market-making, pricing models, and execution engines.
-Perpetual DEXs — High-frequency trading bots, arbitrage, funding rate strategies, liquidation monitoring, and liquidity automation.
-Solana — Memecoin sniper bots, copy trading, wallet tracking, launchpad automation, token analytics, and MEV-aware execution.
-Robinhood — Automated trading tools, portfolio analytics, options automation, and strategy execution.
-AI Trading Systems — Autonomous agents for signal generation, execution, risk management, and portfolio optimization.
-Infrastructure — Low-latency backend services, event-driven architectures, blockchain indexing, real-time market data pipelines, and scalable distributed systems.
+#### 🛠 Tech
 
-Tech Stack: Solana • Rust • TypeScript • Go • Python • EVM • DeFi • AI Agents • Trading Systems • Quantitative Finance
+**Rust • Go • TypeScript • Python • Solana • EVM • AI Agents • DeFi • Trading Systems**
 
-#### 📞 Contact me on here:
+#### 🤝 Let's Connect:
 
 <p> 
     <a href="mailto:assephx@gmail.com" target="_blank"><img alt="Email"
