@@ -3,8 +3,8 @@
 Building low-latency trading infrastructure for crypto and financial markets.
 - Algorithmic trading bots for **Prediction Markets** & **Perpetual DEXs**
 - Quantitative trading systems, market making & execution engines
-- Solana **memecoin trading tools** (snipers, copy trading, wallet tracking)
-- Robinhood trading automation & portfolio analytics
+- Solana **memecoin trading tools** (bundler, booster, snipers, copy trading, wallet tracking..)
+- Robinhood trading automation & portfolio analytics..
 - AI agents for autonomous trading, execution & risk management
 - High-performance backend infrastructure for real-time financial applications
 
