@@ -1,16 +1,17 @@
 #### ⛏ Current Focus:
 
-Building low-latency trading infrastructure for crypto and financial markets.
-- Algorithmic trading bots for **Prediction Markets** & **Perpetual DEXs**
-- Quantitative trading systems, market making & execution engines
-- Solana **memecoin trading tools** (bundler, booster, snipers, copy trading, wallet tracking..)
-- Robinhood trading automation & portfolio analytics..
-- AI agents for autonomous trading, execution & risk management
-- High-performance backend infrastructure for real-time financial applications
+Building post-quantum security infrastructure for blockchains and financial systems, at PostQ Labs.
+
+- Post-quantum cryptography in Rust: ML-KEM, ML-DSA, SLH-DSA and hybrid schemes
+- Quantum-resistant signatures and key management for wallets and protocols
+- PQ migration paths for EVM and Solana: account abstraction, EIP-7702, signature upgrades
+- Protocol-level research on quantum threats to blockchain consensus and custody
+- Misuse-resistant crypto APIs: safety over flexibility
+- Low-latency trading infrastructure for crypto markets (market making, execution engines, AI agents)
 
 #### 🛠 Tech
 
-**Rust • Go • TypeScript • Python • Solana • EVM • AI Agents • DeFi • Trading Systems**
+**Rust • Go • TypeScript • Python • Post-Quantum Cryptography • Lattice Crypto • Solana • EVM • Protocol Engineering • Trading Systems**
 
 #### 🤝 Let's Connect:
 
